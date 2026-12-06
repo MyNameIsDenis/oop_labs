@@ -1,0 +1,14 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "module3_res.h"
+
+IDD_MOD3 DIALOGEX 60, 40, 200, 170
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Робота2 - групи ФІОТ"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Виберіть групу:", IDC_MOD3_TEXT, 10, 8, 180, 10
+    LISTBOX         IDC_MOD3_LIST, 10, 20, 180, 118, LBS_NOTIFY | WS_VSCROLL | WS_BORDER | WS_TABSTOP
+    DEFPUSHBUTTON   "Так",      IDOK,     78, 146, 54, 16
+    PUSHBUTTON      "Відміна",  IDCANCEL, 138, 146, 54, 16
+END

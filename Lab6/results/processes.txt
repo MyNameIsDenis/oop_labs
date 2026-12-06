@@ -1,0 +1,12 @@
+== Після першого запуску ==
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Lab6.exe                     22268 Console                    1    13 284 K
+Object2.exe                  12828 Console                    1    11 580 K
+Object3.exe                   3472 Console                    1    11 616 K
+
+== Після закриття Lab6 ==
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============

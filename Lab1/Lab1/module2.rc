@@ -1,0 +1,14 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "module2_res.h"
+
+IDD_MOD2 DIALOGEX 60, 40, 220, 90
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Робота1 - крок 2 з 2"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Це друге вікно діалогу.\n[< Назад] повертає до першого вікна, [Так] завершує роботу.", IDC_MOD2_TEXT, 12, 12, 196, 30
+    PUSHBUTTON      "< Назад",  IDC_MOD2_BACK, 38, 64, 54, 16
+    DEFPUSHBUTTON   "Так",      IDOK,          98, 64, 54, 16
+    PUSHBUTTON      "Відміна",  IDCANCEL,      158, 64, 54, 16
+END
